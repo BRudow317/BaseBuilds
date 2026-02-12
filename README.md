@@ -1,54 +1,50 @@
-# Project ESLint Configuration Summary
+# Base Build NodeTS
+## Description
+This is the base building blocks for a Node Express TypeScript React Project.
 
-This document provides a summary of the ESLint configuration used in this project, defined in `eslint.config.js`. It leverages ESLint's flat configuration system to ensure consistent code quality and style across JavaScript, JSX, TypeScript, and TSX files, especially within a React environment.
+## How to run.
+1. Clone and enter your project folder.
+2. Run `npm install` to install dependencies.
+3. Run `npm run dev` to start the development server.
+4. Open your browser and navigate to `http://localhost:3000` to see the application.
 
-## Ignored Files and Directories
+## Other Preconfigured Scripts
+You can build and run your own scripts in the `package.json` 
+folder by adding the command and then the terminal command or alias. 
+```shell
+# Build and run the dev server
+npm run dev
+# run the linter to print lint errors
+npm run lint
+# run the linter and fix any fixable errors
+npm run lint:fix
+# Build the production files
+npm run build
+# Start the production server
+npm start
+```
 
-The following paths are ignored by ESLint, meaning files within these directories will not be linted:
+## License
+```text
+MIT License
 
-- `**/dist/*`
-- `**/bin/*`
-- `**/.bin/*`
-- `**/node_modules/*`
-- `**/coverage/*`
-- `**/public/*`
-- `**/Library/*`
-- `.trash/*`
+Copyright (c) 2026 Blaine Rudow
 
-## Core Configuration
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-The configuration starts with ESLint's recommended base rules for JavaScript.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-## React and TypeScript Specific Configurations
-
-For `.js`, `.jsx`, `.ts`, and `.tsx` files, the following configurations are applied:
-
-### Settings
-
-- **React Version Detection**: ESLint is configured to automatically detect the React version, ensuring compatibility with React-specific rules.
-
-### Plugins
-
-The following plugins are enabled to provide comprehensive linting for React and TypeScript:
-
-- `eslint-plugin-react`: For general React best practices and syntax.
-- `eslint-plugin-react-hooks`: For enforcing rules of Hooks.
-- `eslint-plugin-react-refresh`: To ensure Fast Refresh works correctly in development.
-- `@typescript-eslint/eslint-plugin`: For TypeScript-specific linting.
-
-### Rules
-
-- **React Recommended Rules**: Includes all recommended rules from `eslint-plugin-react` and `eslint-plugin-react-hooks`.
-- **JSX Runtime Rules**: Integrates rules specific to the new JSX transform.
-- **`react-refresh/only-export-components`**: Warns if components are not exported, with `allowConstantExport: true` to permit constant exports.
-- **`react/prop-types`**: This rule is explicitly turned `off`, indicating that PropTypes are not enforced, likely in favor of TypeScript or another validation method.
-- **TypeScript ESLint Recommended Rules**: For `.ts` and `.tsx` files, all recommended rules from `@typescript-eslint/eslint-plugin` are applied.
-
-### Language Options
-
-- **ECMAScript Version**: Set to `2020` for all linted files.
-- **Globals**: `browser` globals are enabled, providing access to browser-specific global variables.
-- **Parser Options**:
-    - `ecmaFeatures.jsx`: `true` to enable JSX parsing.
-    - `sourceType`: `module` to indicate that files are ECMAScript modules.
-- **TypeScript Parser**: For `.ts` and `.tsx` files, `@typescript-eslint/parser` is used to correctly parse TypeScript syntax.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
