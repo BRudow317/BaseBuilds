@@ -1,0 +1,30 @@
+{
+    "compilerOptions": {
+      "outDir": "./dist/",
+      "strict": true, // Enables a broad range of type checking validations, including noImplicitAny
+      "module": "commonjs",
+      "moduleResolution": "node",
+      "target": "ES2020",
+      "allowSyntheticDefaultImports": true,
+      "esModuleInterop": true,
+      "resolveJsonModule": true,
+      "sourceMap": true,
+      "skipLibCheck": true,
+      "forceConsistentCasingInFileNames": true,
+      "lib": [
+          "ES2020"
+      ],
+      "types": [
+          "node", "express"
+      ]
+    },
+    "paths": {
+      "@server/*": ["./src/server/*"]
+    },
+    "include": [
+        "src/server/**/*"
+    ],
+    "exclude": [
+        "node_modules"
+    ]
+  }

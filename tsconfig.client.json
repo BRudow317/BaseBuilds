@@ -1,0 +1,28 @@
+{
+        "compilerOptions": {
+            "outDir": "./public/js/",
+            "strict": true, // Enables a broad range of type checking validations, including noImplicitAny
+            "module": "ESNext",
+            "moduleResolution": "node",
+            "target": "ES2020",
+            "jsx": "react-jsx",
+            "allowSyntheticDefaultImports": true,
+            "esModuleInterop": true,
+            "sourceMap": true,
+            "skipLibCheck": true,
+            "forceConsistentCasingInFileNames": true,
+            "lib": [
+                    "DOM", "ES2020"
+            ]
+        },
+        "paths": {
+          "@client/*": ["./src/client/*"]
+        },
+    "include": [
+        "src/client/**/*"
+    ],
+    "exclude": [
+        "node_modules",
+        ".trash"
+    ]
+  }
